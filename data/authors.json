@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "nombre": "Eiichiro Oda",
+    "nacionalidad": "Japón"
+  },
+  {
+    "id": "2",
+    "nombre": "Tite Kubo",
+    "nacionalidad": "Japón"
+  },
+  {
+    "id": "3",
+    "nombre": "Yoo Ryeo Han",
+    "nacionalidad": "Corea del Sur"
+  },
+  {
+    "id": "4",
+    "nombre": "Darlis Stefany",
+    "nacionalidad": "Venezuela"
+  },
+  {
+    "id": "5",
+    "nombre": "Sing Shong",
+    "nacionalidad": "Corea del Sur"
+  },
+  {
+    "id": "5525b060-c40a-408c-a12e-7cb04aa721bb",
+    "nombre": "Karen Valdes",
+    "nacionalidad": "Argentina"
+  }
+]

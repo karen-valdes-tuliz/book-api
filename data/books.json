@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "titulo": "One Piece",
+    "autor": "Eiichiro Oda",
+    "anio": 1997,
+    "genero": "Aventura",
+    "disponible": true
+  },
+  {
+    "id": "2",
+    "titulo": "Bleach",
+    "autor": "Tite Kubo",
+    "anio": 2001,
+    "genero": "Fantasía",
+    "disponible": true
+  },
+  {
+    "id": "3",
+    "titulo": "Trash of the Count's Family",
+    "autor": "Yoo Ryeo Han",
+    "anio": 2018,
+    "genero": "Fantasía",
+    "disponible": true
+  },
+  {
+    "id": "4",
+    "titulo": "H de Harry",
+    "autor": "Darlis Stefany",
+    "anio": 2015,
+    "genero": "Romance",
+    "disponible": true
+  },
+  {
+    "id": "5",
+    "titulo": "Omniscient Reader's Viewpoint",
+    "autor": "Sing Shong",
+    "anio": 2018,
+    "genero": "Fantasía",
+    "disponible": true
+  },
+  {
+    "id": "21d6d1de-b993-41c0-89bf-4eda4474d3f6",
+    "titulo": "Nuevo libro",
+    "autor": "Karen",
+    "anio": 2026,
+    "genero": "Fantasía",
+    "disponible": true
+  }
+]
